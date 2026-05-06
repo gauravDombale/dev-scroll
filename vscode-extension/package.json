@@ -1,0 +1,67 @@
+{
+  "name": "devscroll-vscode",
+  "displayName": "DevScroll",
+  "description": "A DevScroll sidebar that shows one useful developer card every 30 minutes.",
+  "version": "0.1.0",
+  "publisher": "devscroll",
+  "engines": {
+    "vscode": "^1.106.0",
+    "node": ">=24.0.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": ["onView:devscroll.cardView"],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "devscroll",
+          "title": "DevScroll",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "devscroll": [
+        {
+          "id": "devscroll.cardView",
+          "name": "Current Card",
+          "type": "webview"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "DevScroll",
+      "properties": {
+        "devscroll.apiUrl": {
+          "type": "string",
+          "default": "http://localhost:8000",
+          "description": "DevScroll API URL."
+        },
+        "devscroll.refreshMinutes": {
+          "type": "number",
+          "default": 30,
+          "minimum": 5,
+          "description": "Minutes between sidebar card refreshes."
+        },
+        "devscroll.stacks": {
+          "type": "array",
+          "items": { "type": "string" },
+          "default": ["python", "react-nextjs", "typescript"],
+          "description": "Stack tags to request for the sidebar feed."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "npm run compile"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/vscode": "^1.106.0",
+    "typescript": "^5.9.0"
+  }
+}
+
