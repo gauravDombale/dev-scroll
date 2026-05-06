@@ -13,4 +13,5 @@ out/
 dist/
 logs/*.json
 data/*.json
+*.md
 !.env.example
