@@ -1,0 +1,10 @@
+[project]
+name = "devscroll"
+version = "0.1.0"
+description = "Productive doom-scroll for developers."
+requires-python = ">=3.14"
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+

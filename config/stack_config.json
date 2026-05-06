@@ -1,0 +1,167 @@
+[
+  {
+    "name": "react-nextjs",
+    "display": "React / Next.js",
+    "category": "frontend",
+    "sources": [
+      { "type": "rss", "url": "https://nextjs.org/feed.xml", "name": "Next.js blog" },
+      { "type": "devto", "tag": "nextjs", "name": "DEV.to Next.js" },
+      { "type": "devto", "tag": "react", "name": "DEV.to React" },
+      { "type": "github_releases", "repo": "vercel/next.js", "name": "Next.js releases" }
+    ]
+  },
+  {
+    "name": "python",
+    "display": "Python",
+    "category": "language",
+    "sources": [
+      { "type": "rss", "url": "https://blog.python.org/feeds/posts/default", "name": "Python Insider" },
+      { "type": "devto", "tag": "python", "name": "DEV.to Python" },
+      { "type": "reddit", "subreddit": "Python", "name": "r/Python" },
+      { "type": "hn_algolia", "tag": "python", "name": "HN Python" }
+    ]
+  },
+  {
+    "name": "nodejs",
+    "display": "Node.js / Express",
+    "category": "backend",
+    "sources": [
+      { "type": "rss", "url": "https://nodejs.org/en/feed/blog.xml", "name": "Node.js blog" },
+      { "type": "devto", "tag": "node", "name": "DEV.to Node" },
+      { "type": "reddit", "subreddit": "node", "name": "r/node" },
+      { "type": "hn_algolia", "tag": "node.js", "name": "HN Node.js" }
+    ]
+  },
+  {
+    "name": "langchain-langgraph",
+    "display": "LangChain / LangGraph",
+    "category": "ai-llm",
+    "sources": [
+      { "type": "rss", "url": "https://blog.langchain.dev/rss/", "name": "LangChain blog" },
+      { "type": "github_releases", "repo": "langchain-ai/langchain", "name": "LangChain releases" },
+      { "type": "github_releases", "repo": "langchain-ai/langgraph", "name": "LangGraph releases" },
+      { "type": "reddit", "subreddit": "LangChain", "name": "r/LangChain" }
+    ]
+  },
+  {
+    "name": "fastapi",
+    "display": "FastAPI",
+    "category": "backend",
+    "sources": [
+      { "type": "github_releases", "repo": "tiangolo/fastapi", "name": "FastAPI releases" },
+      { "type": "devto", "tag": "fastapi", "name": "DEV.to FastAPI" },
+      { "type": "reddit", "subreddit": "Python", "name": "r/Python FastAPI" },
+      { "type": "hn_algolia", "tag": "fastapi", "name": "HN FastAPI" }
+    ]
+  },
+  {
+    "name": "docker-kubernetes",
+    "display": "Docker / Kubernetes",
+    "category": "devops",
+    "sources": [
+      { "type": "rss", "url": "https://www.docker.com/blog/feed/", "name": "Docker blog" },
+      { "type": "rss", "url": "https://kubernetes.io/feed.xml", "name": "K8s blog" },
+      { "type": "reddit", "subreddit": "devops", "name": "r/devops" },
+      { "type": "devto", "tag": "docker", "name": "DEV.to Docker" }
+    ]
+  },
+  {
+    "name": "typescript",
+    "display": "TypeScript",
+    "category": "language",
+    "sources": [
+      { "type": "rss", "url": "https://devblogs.microsoft.com/typescript/feed/", "name": "TS blog" },
+      { "type": "github_releases", "repo": "microsoft/TypeScript", "name": "TS releases" },
+      { "type": "devto", "tag": "typescript", "name": "DEV.to TypeScript" },
+      { "type": "hn_algolia", "tag": "typescript", "name": "HN TypeScript" }
+    ]
+  },
+  {
+    "name": "postgresql",
+    "display": "PostgreSQL",
+    "category": "database",
+    "sources": [
+      { "type": "rss", "url": "https://www.postgresql.org/news.rss", "name": "PG news" },
+      { "type": "reddit", "subreddit": "PostgreSQL", "name": "r/PostgreSQL" },
+      { "type": "devto", "tag": "postgres", "name": "DEV.to Postgres" },
+      { "type": "hn_algolia", "tag": "postgresql", "name": "HN PostgreSQL" }
+    ]
+  },
+  {
+    "name": "aws-cloud",
+    "display": "AWS / Cloud",
+    "category": "cloud",
+    "sources": [
+      { "type": "rss", "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/", "name": "AWS what's new" },
+      { "type": "reddit", "subreddit": "aws", "name": "r/aws" },
+      { "type": "devto", "tag": "aws", "name": "DEV.to AWS" },
+      { "type": "hn_algolia", "tag": "aws", "name": "HN AWS" }
+    ]
+  },
+  {
+    "name": "golang",
+    "display": "Go (Golang)",
+    "category": "language",
+    "sources": [
+      { "type": "rss", "url": "https://go.dev/blog/feed.atom", "name": "Go blog" },
+      { "type": "reddit", "subreddit": "golang", "name": "r/golang" },
+      { "type": "devto", "tag": "go", "name": "DEV.to Go" },
+      { "type": "hn_algolia", "tag": "golang", "name": "HN Golang" }
+    ]
+  },
+  {
+    "name": "vue-nuxt",
+    "display": "Vue / Nuxt",
+    "category": "frontend",
+    "sources": [
+      { "type": "rss", "url": "https://blog.vuejs.org/feed.rss", "name": "Vue blog" },
+      { "type": "github_releases", "repo": "nuxt/nuxt", "name": "Nuxt releases" },
+      { "type": "devto", "tag": "vue", "name": "DEV.to Vue" },
+      { "type": "reddit", "subreddit": "vuejs", "name": "r/vuejs" }
+    ]
+  },
+  {
+    "name": "rust",
+    "display": "Rust",
+    "category": "language",
+    "sources": [
+      { "type": "rss", "url": "https://blog.rust-lang.org/feed.xml", "name": "Rust blog" },
+      { "type": "reddit", "subreddit": "rust", "name": "r/rust" },
+      { "type": "devto", "tag": "rust", "name": "DEV.to Rust" },
+      { "type": "hn_algolia", "tag": "rust", "name": "HN Rust" }
+    ]
+  },
+  {
+    "name": "graphql",
+    "display": "GraphQL",
+    "category": "api",
+    "sources": [
+      { "type": "devto", "tag": "graphql", "name": "DEV.to GraphQL" },
+      { "type": "github_releases", "repo": "graphql/graphql-js", "name": "GraphQL releases" },
+      { "type": "reddit", "subreddit": "graphql", "name": "r/graphql" },
+      { "type": "hn_algolia", "tag": "graphql", "name": "HN GraphQL" }
+    ]
+  },
+  {
+    "name": "react-native",
+    "display": "React Native",
+    "category": "mobile",
+    "sources": [
+      { "type": "rss", "url": "https://reactnative.dev/blog/rss.xml", "name": "RN blog" },
+      { "type": "github_releases", "repo": "expo/expo", "name": "Expo releases" },
+      { "type": "devto", "tag": "reactnative", "name": "DEV.to RN" },
+      { "type": "reddit", "subreddit": "reactnative", "name": "r/reactnative" }
+    ]
+  },
+  {
+    "name": "devops-cicd",
+    "display": "DevOps / CI-CD",
+    "category": "devops",
+    "sources": [
+      { "type": "rss", "url": "https://github.blog/feed/", "name": "GitHub blog" },
+      { "type": "rss", "url": "https://about.gitlab.com/atom.xml", "name": "GitLab blog" },
+      { "type": "reddit", "subreddit": "devops", "name": "r/devops" },
+      { "type": "devto", "tag": "cicd", "name": "DEV.to CI-CD" }
+    ]
+  }
+]
